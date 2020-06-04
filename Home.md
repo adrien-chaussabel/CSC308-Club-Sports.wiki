@@ -1,1 +1,1 @@
-[Test](report-output.html)
+![ESLint Report SS](https://imgur.com/a/6ZzO1MG)
