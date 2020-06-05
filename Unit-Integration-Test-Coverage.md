@@ -1,0 +1,1 @@
+![Jest Coverage Screenshot](https://i.imgur.com/4lpFU3C.png)
