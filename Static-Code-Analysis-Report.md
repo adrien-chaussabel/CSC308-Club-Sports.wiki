@@ -1,1 +1,1 @@
-![Report Screenshot](https://i.imgur.com/F3ycOJG.png)
+![Report Screenshot](https://i.imgur.com/8AwvVUG.png)
